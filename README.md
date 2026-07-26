@@ -34,23 +34,6 @@
 
 ---
 
-## Featured Projects
-
-### Offline PDF Intelligence System
-> Offline RAG-based PDF query system using semantic search.
-
- Repo: https://github.com/AbhayPratap01/Offline-PDF-Intelligence-System
-
----
-
-### Gamified Life OS
-> RPG-inspired productivity and habit tracking platform.
-> Track consistency, goals, and productivity visually.
-
- Repo: https://github.com/AbhayPratap01/GamifiedLifeOS
-
----
-
 ## GitHub Stats
 
 <p align="center">
